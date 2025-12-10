@@ -3,6 +3,8 @@
 
 #define CARGO_LEN 30
 
+#include "cliente.h"
+
 typedef struct {
     int codigo;
     char nome[NOME_LEN];
@@ -11,11 +13,11 @@ typedef struct {
     float salario;
 } Funcionario;
 
-/* Funções */
+
 int gerarCodigoFuncionario();
 int cadastrarFuncionario();
 Funcionario* buscarFuncionarioPorCodigo(int codigo);
 Funcionario* buscarFuncionarioPorNome(const char* nome);
 void listarFuncionarios();
 
-#endif /* FUNCIONARIO_H */
+#endif 
